@@ -1,0 +1,2 @@
+The UI presents an overview of a month. By clicking on a day it gets highlighted and registered.
+For the supervisor each day contains a list of registered employees and information if the dates are authorized yet. 
