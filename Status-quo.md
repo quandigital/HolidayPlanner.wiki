@@ -14,7 +14,11 @@ The relevant view for displaying the month is the calendar.blade.php. It receive
 
 # Controllers
 
-The controller being used for the above mentioned functionalities is the PagesController. 
+The controller being used for the above mentioned functionalities is the PagesController. There are three more controllers being set up: Supervisor-, User- and HolidayController. In each there is a solution implemented to keep the controllers and models via dependency injection free from eloquent code and thereby making the app independent of the database technology used.
+
+# Authentication
+
+The out of the box Laravel authentication is used at the moment. Log out has to be done manually via /auth/logout.
 
 # Database setup
 
