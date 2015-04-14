@@ -10,7 +10,11 @@ Two models are used: User and Holiday. Besides there is calendar class in app/ca
 
 # Views
 
-The relevant view for displaying the month is the calendar.blade.php. It receives an array with the registered holidays where the indices correspond to the registered days of the month from the PagesController.
+The relevant view for displaying the month is the calendar.blade.php. It receives an array with the registered holidays where the indices correspond to the registered days of the month from the PagesController. There are three more controllers Supervisor, 
+
+# Controllers
+
+The controller being used for the above mentioned functionalities is the PagesController. 
 
 # Database setup
 
