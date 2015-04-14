@@ -1,7 +1,7 @@
 # Available functionalities
 
 Right now it is possible to log in a user and get shown a view of the current month. If the user has already some registered holidays they are highlighted in blue.
-Days can be clicked and thereby being stored to and deleted from the database via ajax calls. Next and previous months are also correctly displayed.
+Days can be clicked and thereby being stored to and deleted from the database via ajax calls. Next and previous months are also correctly displayed. There is counter that shows the remaining available holidays that can be registered. 
 The whole admin functionality has to be added.
 
 # Models
